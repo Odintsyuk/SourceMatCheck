@@ -1,0 +1,8 @@
+{
+    "drug": "18F-ДОФА",
+    "sheet": 5,
+    "usecols": "D, Y, AH, AT, AZ",
+    "header": 0,
+    "skiprows": 8,
+    "nrows": 18
+}
